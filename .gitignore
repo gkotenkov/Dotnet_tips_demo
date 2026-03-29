@@ -17,6 +17,9 @@ obj/
 *.DotSettings.user
 launchSettings.json
 
+## Claude
+.claude/
+
 ## OS
 Thumbs.db
 Desktop.ini
